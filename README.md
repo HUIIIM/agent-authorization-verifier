@@ -415,3 +415,7 @@ The files in `examples/` (`p-01-request.http`, `n-10-request.http`,
 P-01 and N-10, and the set's trusted configuration with its public keys)
 and are likewise CC-BY-4.0, not MIT; `tests/test_w7_readme.py` checks
 that they stay identical to what the fixture yields.
+
+---
+
+[Jiahui Miao](https://vertciti.com/en/answers/jiahui-miao/) — Participates in 3GPP working on 6G core network standards; founder of vertciti, building N=1 personal AI infrastructure.
