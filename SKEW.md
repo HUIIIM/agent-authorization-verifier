@@ -134,9 +134,10 @@ rejection rule.
 | N-21 | CLIENT_REJECT COVERAGE/E_COVERAGE_FORBIDDEN | -09-applicable, clarified clause | #419 (CONNECT family) |
 | N-22 | probe (verifier selection by label) | not judgeable in either version | tag-selection rule unchanged |
 
-**Headline: 29 of 29 judged vectors are -09-applicable; 0 are -08-only.**
-Twenty-six rest on textually unchanged rules; three (P-04, N-02, N-21)
-rest on the single clarified clause (#419), where -09 confirms the
+**Headline: all 29 judged vectors were checked against -09; none is
+invalidated by the revision, and 0 are -08-only.** 23 expectations hold
+under -09: 20 rest on textually unchanged rules and three (P-04, N-02,
+N-21) rest on the single clarified clause (#419), where -09 confirms the
 suite's existing construction. The six behavior probes are not judgeable
 by an artifact verifier under either version -- a scope boundary, not
 skew. The three observations are unjudged in both versions; observation
