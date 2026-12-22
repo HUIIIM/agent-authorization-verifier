@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "N-08@T0+60",
+  "vector_id": "N-08",
+  "recipient_role": "server",
+  "protocol_version_sent": "1",
+  "request_sha256": "ad484c49163b4cee0909c8238652c992d542f61f4cad4e2802401e6ccc243a0b",
+  "message_sha256": "11e97c5f58ed9b9c55404c96e55da5ceca263af8d1c356d683e575f221305981",
+  "corresponding_request_sha256": null,
+  "command": [
+    "python3",
+    "adapters/wimse_conformance_adapter.py"
+  ],
+  "timeout_seconds": 10,
+  "exit_code": 0,
+  "timed_out": false,
+  "spawn_error": null,
+  "elapsed_ms": 83,
+  "stdout": {
+    "text": "{\"protocol_version\": \"1\", \"vector_id\": \"N-08\", \"evaluation_id\": \"N-08@T0+60\", \"outcome\": \"REJECT\", \"failure_stage\": \"SELECT\", \"failure_code\": \"E_TAG_AMBIGUOUS\", \"reconstructed_signature_base\": null, \"signature_base_unavailable_reason\": \"ambiguous_signature\", \"notes\": \"CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=fail/E_TAG_AMBIGUOUS: 2 signatures carry tag='wimse-workload-to-workload': ['sig1', 'sig2']; PARAMS=blocked; COVERAGE=blocked; BASE=blocked; DIGEST=skip; CRYPTO=blocked; AUD=blocked; BINDING=skip; WINDOW=blocked\"}\n",
+    "bytes": 526,
+    "truncated": false
+  },
+  "stderr": {
+    "text": "",
+    "bytes": 0,
+    "truncated": false
+  },
+  "outcome": "REJECT",
+  "error": null
+}

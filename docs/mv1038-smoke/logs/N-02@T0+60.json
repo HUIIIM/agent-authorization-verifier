@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "N-02@T0+60",
+  "vector_id": "N-02",
+  "recipient_role": "server",
+  "protocol_version_sent": "1",
+  "request_sha256": "10ab2efe6710a7d68fb1544d2152da7ce3497fc39c88f1e809de3ef19b7c1da7",
+  "message_sha256": "a496a9c0b4d21ceea7d5291f0df74c79e75bdddf7ac4f0b0c001180466268b61",
+  "corresponding_request_sha256": null,
+  "command": [
+    "python3",
+    "adapters/wimse_conformance_adapter.py"
+  ],
+  "timeout_seconds": 10,
+  "exit_code": 0,
+  "timed_out": false,
+  "spawn_error": null,
+  "elapsed_ms": 85,
+  "stdout": {
+    "text": "{\"protocol_version\": \"1\", \"vector_id\": \"N-02\", \"evaluation_id\": \"N-02@T0+60\", \"outcome\": \"REJECT\", \"failure_stage\": \"COVERAGE\", \"failure_code\": \"E_COVERAGE_FORBIDDEN\", \"reconstructed_signature_base\": null, \"signature_base_unavailable_reason\": \"error\", \"notes\": \"CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=fail/E_COVERAGE_FORBIDDEN: component(s) that MUST NOT be signed are signed: @path; BASE=fail/E_BASE_COMPONENT: @path cannot be derived for a CONNECT request; DIGEST=skip; CRYPTO=blocked; AUD=pass; BINDING=skip; WINDOW=pass\"}\n",
+    "bytes": 558,
+    "truncated": false
+  },
+  "stderr": {
+    "text": "",
+    "bytes": 0,
+    "truncated": false
+  },
+  "outcome": "REJECT",
+  "error": null
+}

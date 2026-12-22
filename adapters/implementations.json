@@ -1,0 +1,10 @@
+[
+  {
+    "name": "agent-authorization-verifier",
+    "version": "0.1.0",
+    "commit": "100ccce52065d73f03248dd986eb2ba95e4fcfca",
+    "url": "https://github.com/HUIIIM/agent-authorization-verifier",
+    "command": ["python3", "adapters/wimse_conformance_adapter.py"],
+    "roles": ["verifier"]
+  }
+]

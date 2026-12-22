@@ -1,0 +1,97 @@
+{
+  "dataset_file_md5": "c2c2db1b526adeb8fd8f861f24488bcb",
+  "verify_time_unix": 1795000060,
+  "N-22": [
+    {
+      "variant": "published",
+      "message_sha256": "8989b504b824962149468bd10eb45d22ebc3d4a5d7f7bbe8ef174b60841a9aa4",
+      "labels_in_order": [
+        "sig1",
+        "sig2"
+      ],
+      "wimse_tagged": [
+        "sig2"
+      ],
+      "selected": "sig2",
+      "outcome": "ACCEPT",
+      "selected_by_tag": true
+    },
+    {
+      "variant": "member order reversed",
+      "message_sha256": "2c4e8795d184d8bc07313fabc5ef5a42e5c10f2ed34104c19fadf8362d5cdb09",
+      "labels_in_order": [
+        "sig2",
+        "sig1"
+      ],
+      "wimse_tagged": [
+        "sig2"
+      ],
+      "selected": "sig2",
+      "outcome": "ACCEPT",
+      "selected_by_tag": true
+    },
+    {
+      "variant": "labels exchanged",
+      "message_sha256": "38c33219dcc19dd26832a49aae95b707321d5180905c02df0ce734179af22d45",
+      "labels_in_order": [
+        "sig2",
+        "sig1"
+      ],
+      "wimse_tagged": [
+        "sig1"
+      ],
+      "selected": "sig1",
+      "outcome": "ACCEPT",
+      "selected_by_tag": true
+    }
+  ],
+  "N-20": {
+    "control_valid_wit": {
+      "message_sha256": "fe6fbddc22ca045c2e75322361bc48e4f2a53beee1c9317ee62e711de8602362",
+      "calls": [
+        "validate_wit",
+        "verify_message_signature"
+      ],
+      "outcome": "ACCEPT",
+      "failure_stage": null,
+      "failure_code": null,
+      "stages": {
+        "CONTEXT": "pass",
+        "PARSE": "pass",
+        "WIT": "pass",
+        "SELECT": "pass",
+        "PARAMS": "pass",
+        "COVERAGE": "pass",
+        "BASE": "pass",
+        "DIGEST": "skip",
+        "CRYPTO": "pass",
+        "AUD": "pass",
+        "BINDING": "skip",
+        "WINDOW": "pass"
+      }
+    },
+    "expired_wit_valid_signature": {
+      "message_sha256": "0025ca09d1751dcf297b198e9b2731d6752217ca2f4f242f459a2fec1777bf23",
+      "calls": [
+        "validate_wit"
+      ],
+      "outcome": "REJECT",
+      "failure_stage": "WIT",
+      "failure_code": "E_WIT_EXP",
+      "stages": {
+        "CONTEXT": "pass",
+        "PARSE": "pass",
+        "WIT": "fail",
+        "SELECT": "pass",
+        "PARAMS": "pass",
+        "COVERAGE": "pass",
+        "BASE": "pass",
+        "DIGEST": "skip",
+        "CRYPTO": "blocked",
+        "AUD": "pass",
+        "BINDING": "skip",
+        "WINDOW": "pass"
+      }
+    }
+  }
+}

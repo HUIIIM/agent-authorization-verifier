@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "N-12@T0+60",
+  "vector_id": "N-12",
+  "recipient_role": "client",
+  "protocol_version_sent": "1",
+  "request_sha256": "022de5c9c1b55f81efb1b74a2c64ff09b944a62ff3b578be3b5bdc012fd9057a",
+  "message_sha256": "96f546ce879b3ae5e1dffa411c6b113a0b3960de48994777b56a1ae480bcdb9c",
+  "corresponding_request_sha256": "fe6fbddc22ca045c2e75322361bc48e4f2a53beee1c9317ee62e711de8602362",
+  "command": [
+    "python3",
+    "adapters/wimse_conformance_adapter.py"
+  ],
+  "timeout_seconds": 10,
+  "exit_code": 0,
+  "timed_out": false,
+  "spawn_error": null,
+  "elapsed_ms": 117,
+  "stdout": {
+    "text": "{\"protocol_version\": \"1\", \"vector_id\": \"N-12\", \"evaluation_id\": \"N-12@T0+60\", \"outcome\": \"CLIENT_REJECT\", \"failure_stage\": \"PARAMS\", \"failure_code\": \"E_REQNONCE_MISSING\", \"reconstructed_signature_base\": \"\\\"@status\\\": 404\\n\\\"workload-identity-token\\\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWIta2V5Iiwia3R5IjoiT0tQIiwieCI6IjRqVkF6Z0VQTzVuLTZqdWpTaXlRTUU1dC10SXpaQXBiaFI1Y1RQb2VkSUkifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1iLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0IifQ.iBAAT-2xF6Polfa49cDu4THgh3zhCdbAitBM5JIgxuuCEdbjMKglKVskt7E78jdE42i3FMMP9-Lw0PLRXwXaBQ\\n\\\"content-type\\\": text/plain\\n\\\"content-digest\\\": sha-256=:uJC3qmCc7n6/6w4N2I0vAfj1cd/hTOAhxLEYXmPbNno=:\\n\\\"@method\\\";req: GET\\n\\\"@path\\\";req: /gimme-ice-cream\\n\\\"@query\\\";req: ?flavor=vanilla\\n\\\"@signature-params\\\": (\\\"@status\\\" \\\"workload-identity-token\\\" \\\"content-type\\\" \\\"content-digest\\\" \\\"@method\\\";req \\\"@path\\\";req \\\"@query\\\";req);created=1795000002;expires=1795000302;nonce=\\\"2b8e4f0a9d1c3756e0a2b4c6d8f0a1b3\\\";tag=\\\"wimse-workload-to-workload\\\"\", \"signature_base_unavailable_reason\": null, \"notes\": \"CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=fail/E_REQNONCE_MISSING: signed response does not carry wimse-req-nonce (section 3.4); COVERAGE=pass; BASE=pass; DIGEST=pass; CRYPTO=pass; AUD=skip; BINDING=blocked; WINDOW=pass\"}\n",
+    "bytes": 1500,
+    "truncated": false
+  },
+  "stderr": {
+    "text": "",
+    "bytes": 0,
+    "truncated": false
+  },
+  "outcome": "CLIENT_REJECT",
+  "error": null
+}

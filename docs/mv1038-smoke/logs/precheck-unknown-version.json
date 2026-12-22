@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "PRECHECK-unknown-version",
+  "vector_id": "PRECHECK",
+  "recipient_role": "server",
+  "protocol_version_sent": "999",
+  "request_sha256": "5ad2d125c202ae0af983849476c7146cd685ab923311166449202da0f06fd882",
+  "message_sha256": "c985a0a0dd09dc5e766d3c4dffd2df8d3e4f0e9305f4e8be435540bbb79148bd",
+  "corresponding_request_sha256": null,
+  "command": [
+    "python3",
+    "adapters/wimse_conformance_adapter.py"
+  ],
+  "timeout_seconds": 10,
+  "exit_code": 0,
+  "timed_out": false,
+  "spawn_error": null,
+  "elapsed_ms": 453,
+  "stdout": {
+    "text": "{\"protocol_version\": \"1\", \"vector_id\": \"PRECHECK\", \"evaluation_id\": \"PRECHECK-unknown-version\", \"outcome\": \"ERROR\", \"failure_stage\": null, \"failure_code\": null, \"reconstructed_signature_base\": null, \"signature_base_unavailable_reason\": \"error\", \"error\": {\"type\": \"unknown_protocol_version\", \"detail\": \"speaks '1', was sent '999'\"}}\n",
+    "bytes": 332,
+    "truncated": false
+  },
+  "stderr": {
+    "text": "",
+    "bytes": 0,
+    "truncated": false
+  },
+  "outcome": "ERROR",
+  "error": null
+}

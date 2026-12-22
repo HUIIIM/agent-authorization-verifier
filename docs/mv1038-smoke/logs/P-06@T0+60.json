@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "P-06@T0+60",
+  "vector_id": "P-06",
+  "recipient_role": "server",
+  "protocol_version_sent": "1",
+  "request_sha256": "0d5f5774cbab1bf0f4eaac6d9683983fd9878cbe0c072459032047eea5eb9339",
+  "message_sha256": "8989b504b824962149468bd10eb45d22ebc3d4a5d7f7bbe8ef174b60841a9aa4",
+  "corresponding_request_sha256": null,
+  "command": [
+    "python3",
+    "adapters/wimse_conformance_adapter.py"
+  ],
+  "timeout_seconds": 10,
+  "exit_code": 0,
+  "timed_out": false,
+  "spawn_error": null,
+  "elapsed_ms": 86,
+  "stdout": {
+    "text": "{\"protocol_version\": \"1\", \"vector_id\": \"P-06\", \"evaluation_id\": \"P-06@T0+60\", \"outcome\": \"ACCEPT\", \"failure_stage\": null, \"failure_code\": null, \"reconstructed_signature_base\": \"\\\"@method\\\": GET\\n\\\"@path\\\": /gimme-ice-cream\\n\\\"@query\\\": ?flavor=vanilla\\n\\\"workload-identity-token\\\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\\n\\\"@signature-params\\\": (\\\"@method\\\" \\\"@path\\\" \\\"@query\\\" \\\"workload-identity-token\\\");created=1795000000;expires=1795000300;nonce=\\\"f0e1d2c3b4a5968778695a4b3c2d1e0f\\\";tag=\\\"wimse-workload-to-workload\\\";wimse-aud=\\\"https://svcb.example.com/gimme-ice-cream\\\"\", \"signature_base_unavailable_reason\": null, \"notes\": \"CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=pass; AUD=pass; BINDING=skip; WINDOW=pass\"}\n",
+    "bytes": 1248,
+    "truncated": false
+  },
+  "stderr": {
+    "text": "",
+    "bytes": 0,
+    "truncated": false
+  },
+  "outcome": "ACCEPT",
+  "error": null
+}

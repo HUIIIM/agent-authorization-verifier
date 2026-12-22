@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "N-15@T0+60",
+  "vector_id": "N-15",
+  "recipient_role": "server",
+  "protocol_version_sent": "1",
+  "request_sha256": "6474971350e573b0528071fad71601f23c8fc06d744ea5de67954633baea30d8",
+  "message_sha256": "0977f4176ecb31f225b106a23dd76e29968a38f3cbeb7f8ac425742c971fd79f",
+  "corresponding_request_sha256": null,
+  "command": [
+    "python3",
+    "adapters/wimse_conformance_adapter.py"
+  ],
+  "timeout_seconds": 10,
+  "exit_code": 0,
+  "timed_out": false,
+  "spawn_error": null,
+  "elapsed_ms": 87,
+  "stdout": {
+    "text": "{\"protocol_version\": \"1\", \"vector_id\": \"N-15\", \"evaluation_id\": \"N-15@T0+60\", \"outcome\": \"REJECT\", \"failure_stage\": \"CRYPTO\", \"failure_code\": \"E_SIGNATURE_INVALID\", \"reconstructed_signature_base\": \"\\\"@method\\\": GET\\n\\\"@path\\\": /gimme-ice-cream\\n\\\"@query\\\": ?flavor=vanilla\\n\\\"workload-identity-token\\\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\\n\\\"@signature-params\\\": (\\\"@method\\\" \\\"@path\\\" \\\"@query\\\" \\\"workload-identity-token\\\");created=1795000000;expires=1795000300;nonce=\\\"abcdef0123456789abcdef0123456789\\\";tag=\\\"wimse-workload-to-workload\\\";wimse-aud=\\\"https://svcb.example.com/gimme-ice-cream\\\"\", \"signature_base_unavailable_reason\": null, \"notes\": \"CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=fail/E_SIGNATURE_INVALID: signature does not verify under the cnf-bound key; AUD=pass; BINDING=skip; WINDOW=pass\"}\n",
+    "bytes": 1340,
+    "truncated": false
+  },
+  "stderr": {
+    "text": "",
+    "bytes": 0,
+    "truncated": false
+  },
+  "outcome": "REJECT",
+  "error": null
+}

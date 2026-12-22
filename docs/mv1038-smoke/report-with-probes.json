@@ -1,0 +1,2125 @@
+{
+  "schema_version": 5,
+  "suite_version": "0.6.1",
+  "suite_commit": null,
+  "contract_version": "protocol-v2.3-2026-12-10",
+  "materialisation_manifest_sha256": null,
+  "evaluation_timeout_seconds": 10,
+  "dataset": {
+    "set_version": "v4",
+    "deposit_version": "v6",
+    "draft_version": "draft-ietf-wimse-http-signature-08",
+    "doi": "10.5281/zenodo.25077701",
+    "doi_status": "recorded",
+    "doi_previous": "10.5281/zenodo.25073165",
+    "doi_baseline_reproduction": "10.5281/zenodo.24184599",
+    "file_md5": "c2c2db1b526adeb8fd8f861f24488bcb",
+    "counts": {
+      "positive": 6,
+      "negative": 23,
+      "observation": 3,
+      "judged_total": 29
+    }
+  },
+  "implementation": {
+    "name": "agent-authorization-verifier",
+    "version": "0.1.0"
+  },
+  "run_time_utc": "2026-12-22T23:29:40Z",
+  "layers": {
+    "message": {
+      "entries": 23,
+      "evaluations": 24,
+      "rates": {
+        "positive_acceptance": {
+          "numerator": 6,
+          "denominator": 6,
+          "percent": 100.0
+        },
+        "negative_rejection": {
+          "numerator": 17,
+          "denominator": 17,
+          "percent": 100.0
+        },
+        "message_agreement": {
+          "numerator": 23,
+          "denominator": 23,
+          "percent": 100.0
+        }
+      }
+    },
+    "probes": {
+      "sender": {
+        "ids": [
+          "N-16",
+          "N-19"
+        ],
+        "covered": [],
+        "not_covered": [
+          "N-16",
+          "N-19"
+        ],
+        "rate": null
+      },
+      "server": {
+        "ids": [
+          "N-17",
+          "N-18"
+        ],
+        "covered": [],
+        "not_covered": [
+          "N-17",
+          "N-18"
+        ],
+        "rate": null
+      },
+      "verifier": {
+        "ids": [
+          "N-20",
+          "N-22"
+        ],
+        "covered": [
+          "N-22"
+        ],
+        "not_covered": [
+          "N-20"
+        ],
+        "rate": null
+      }
+    },
+    "covered_roles": [],
+    "full_set": null,
+    "full_set_withheld_reason": "probes not fully covered: N-16, N-17, N-18, N-19, N-20"
+  },
+  "skew_note": "6 positive / 23 negative: attack-weighted by design, not a balanced set",
+  "breakdowns": {
+    "family": [
+      {
+        "axis": "family",
+        "key": "family_1_signature_base_reconstruction",
+        "label": "Family 1 — Signature-base reconstruction errors",
+        "ids": [],
+        "note": "no primary negative",
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      {
+        "axis": "family",
+        "key": "family_2_coverage_and_parameters",
+        "label": "Family 2 — Coverage and parameter failures",
+        "ids": [
+          "N-01",
+          "N-02",
+          "N-03",
+          "N-04",
+          "N-05",
+          "N-06",
+          "N-07",
+          "N-08",
+          "N-10",
+          "N-11",
+          "N-12",
+          "N-15",
+          "N-21"
+        ],
+        "note": null,
+        "numerator": 13,
+        "denominator": 13,
+        "percent": 100.0
+      },
+      {
+        "axis": "family",
+        "key": "family_3_validity_window",
+        "label": "Family 3 — Validity-window failures",
+        "ids": [
+          "N-09",
+          "N-09b"
+        ],
+        "note": null,
+        "numerator": 2,
+        "denominator": 2,
+        "percent": 100.0
+      },
+      {
+        "axis": "family",
+        "key": "family_4_binding_scope",
+        "label": "Family 4 — Binding-scope failures",
+        "ids": [
+          "N-13",
+          "N-14"
+        ],
+        "note": null,
+        "numerator": 2,
+        "denominator": 2,
+        "percent": 100.0
+      }
+    ],
+    "surface": [
+      {
+        "axis": "surface",
+        "key": "message_level",
+        "label": "Message-level negatives",
+        "ids": [
+          "N-01",
+          "N-02",
+          "N-03",
+          "N-04",
+          "N-05",
+          "N-06",
+          "N-07",
+          "N-08",
+          "N-09",
+          "N-09b",
+          "N-10",
+          "N-11",
+          "N-12",
+          "N-13",
+          "N-14",
+          "N-15",
+          "N-21"
+        ],
+        "numerator": 17,
+        "denominator": 17,
+        "percent": 100.0
+      },
+      {
+        "axis": "surface",
+        "key": "probe_sender",
+        "label": "Probes — sender",
+        "ids": [
+          "N-16",
+          "N-19"
+        ],
+        "not_covered": [
+          "N-16",
+          "N-19"
+        ],
+        "numerator": null,
+        "denominator": 2,
+        "percent": null
+      },
+      {
+        "axis": "surface",
+        "key": "probe_server",
+        "label": "Probes — server",
+        "ids": [
+          "N-17",
+          "N-18"
+        ],
+        "not_covered": [
+          "N-17",
+          "N-18"
+        ],
+        "numerator": null,
+        "denominator": 2,
+        "percent": null
+      },
+      {
+        "axis": "surface",
+        "key": "probe_verifier",
+        "label": "Probes — verifier",
+        "ids": [
+          "N-20",
+          "N-22"
+        ],
+        "not_covered": [
+          "N-20"
+        ],
+        "numerator": null,
+        "denominator": 2,
+        "percent": null
+      }
+    ],
+    "stage": [
+      {
+        "axis": "stage",
+        "key": "AUD",
+        "label": "AUD",
+        "ids": [
+          "N-10"
+        ],
+        "numerator": 1,
+        "denominator": 1,
+        "percent": 100.0
+      },
+      {
+        "axis": "stage",
+        "key": "BINDING",
+        "label": "BINDING",
+        "ids": [
+          "N-13",
+          "N-14"
+        ],
+        "numerator": 2,
+        "denominator": 2,
+        "percent": 100.0
+      },
+      {
+        "axis": "stage",
+        "key": "COVERAGE",
+        "label": "COVERAGE",
+        "ids": [
+          "N-01",
+          "N-02",
+          "N-03",
+          "N-21"
+        ],
+        "numerator": 4,
+        "denominator": 4,
+        "percent": 100.0
+      },
+      {
+        "axis": "stage",
+        "key": "CRYPTO",
+        "label": "CRYPTO",
+        "ids": [
+          "N-15"
+        ],
+        "numerator": 1,
+        "denominator": 1,
+        "percent": 100.0
+      },
+      {
+        "axis": "stage",
+        "key": "DIGEST",
+        "label": "DIGEST",
+        "ids": [
+          "N-04"
+        ],
+        "numerator": 1,
+        "denominator": 1,
+        "percent": 100.0
+      },
+      {
+        "axis": "stage",
+        "key": "PARAMS",
+        "label": "PARAMS",
+        "ids": [
+          "N-05",
+          "N-06",
+          "N-07",
+          "N-11",
+          "N-12"
+        ],
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      {
+        "axis": "stage",
+        "key": "SELECT",
+        "label": "SELECT",
+        "ids": [
+          "N-08"
+        ],
+        "numerator": 1,
+        "denominator": 1,
+        "percent": 100.0
+      },
+      {
+        "axis": "stage",
+        "key": "WINDOW",
+        "label": "WINDOW",
+        "ids": [
+          "N-09",
+          "N-09b"
+        ],
+        "numerator": 2,
+        "denominator": 2,
+        "percent": 100.0
+      },
+      {
+        "axis": "stage",
+        "key": "E_ENTROPY",
+        "label": "E_ENTROPY (probe, sender)",
+        "ids": [
+          "N-16"
+        ],
+        "numerator": null,
+        "denominator": 1,
+        "percent": null
+      },
+      {
+        "axis": "stage",
+        "key": "E_ERROR_SURFACE",
+        "label": "E_ERROR_SURFACE (probe, server)",
+        "ids": [
+          "N-17"
+        ],
+        "numerator": null,
+        "denominator": 1,
+        "percent": null
+      },
+      {
+        "axis": "stage",
+        "key": "E_UNSIGNED_SUCCESS",
+        "label": "E_UNSIGNED_SUCCESS (probe, server)",
+        "ids": [
+          "N-18"
+        ],
+        "numerator": null,
+        "denominator": 1,
+        "percent": null
+      },
+      {
+        "axis": "stage",
+        "key": "E_ACCEPT_SIG_WEAK",
+        "label": "E_ACCEPT_SIG_WEAK (probe, sender)",
+        "ids": [
+          "N-19"
+        ],
+        "numerator": null,
+        "denominator": 1,
+        "percent": null
+      },
+      {
+        "axis": "stage",
+        "key": "E_PROCESS_ORDER",
+        "label": "E_PROCESS_ORDER (probe, verifier)",
+        "ids": [
+          "N-20"
+        ],
+        "numerator": null,
+        "denominator": 1,
+        "percent": null
+      },
+      {
+        "axis": "stage",
+        "key": "E_SELECTION_BY_LABEL",
+        "label": "E_SELECTION_BY_LABEL (probe, verifier)",
+        "ids": [
+          "N-22"
+        ],
+        "numerator": 1,
+        "denominator": 1,
+        "percent": 100.0
+      }
+    ]
+  },
+  "stage_summary": {
+    "stage_match": [
+      "N-01",
+      "N-02",
+      "N-03",
+      "N-04",
+      "N-05",
+      "N-06",
+      "N-07",
+      "N-08",
+      "N-09b",
+      "N-10",
+      "N-11",
+      "N-12",
+      "N-13",
+      "N-14",
+      "N-15",
+      "N-21"
+    ],
+    "stage_cascade": [],
+    "stage_divergent": [
+      "N-09"
+    ],
+    "stage_not_reported": []
+  },
+  "entries": [
+    {
+      "id": "P-01",
+      "kind": "positive",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "ACCEPT",
+      "actual_outcome": "ACCEPT",
+      "evaluations": [
+        {
+          "evaluation_id": "P-01@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "ACCEPT",
+          "actual_outcome": "ACCEPT",
+          "failure_stage": null,
+          "failure_code": null,
+          "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": null,
+      "actual_stage": null,
+      "expected_code": null,
+      "actual_code": null,
+      "cascade_stages": [],
+      "stage_status": "not_applicable",
+      "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=pass; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "P-01",
+        "flags": [
+          "no_attack_family",
+          "message_level",
+          "all_pass"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3, 3.3",
+          "quote": "none-in-entry"
+        }
+      ]
+    },
+    {
+      "id": "P-02",
+      "kind": "positive",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "ACCEPT",
+      "actual_outcome": "ACCEPT",
+      "evaluations": [
+        {
+          "evaluation_id": "P-02@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "client",
+          "expected_outcome": "ACCEPT",
+          "actual_outcome": "ACCEPT",
+          "failure_stage": null,
+          "failure_code": null,
+          "signature_base": "\"@status\": 404\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWIta2V5Iiwia3R5IjoiT0tQIiwieCI6IjRqVkF6Z0VQTzVuLTZqdWpTaXlRTUU1dC10SXpaQXBiaFI1Y1RQb2VkSUkifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1iLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0IifQ.iBAAT-2xF6Polfa49cDu4THgh3zhCdbAitBM5JIgxuuCEdbjMKglKVskt7E78jdE42i3FMMP9-Lw0PLRXwXaBQ\n\"content-type\": text/plain\n\"content-digest\": sha-256=:uJC3qmCc7n6/6w4N2I0vAfj1cd/hTOAhxLEYXmPbNno=:\n\"@method\";req: GET\n\"@path\";req: /gimme-ice-cream\n\"@query\";req: ?flavor=vanilla\n\"@signature-params\": (\"@status\" \"workload-identity-token\" \"content-type\" \"content-digest\" \"@method\";req \"@path\";req \"@query\";req);created=1795000002;expires=1795000302;nonce=\"2b8e4f0a9d1c3756e0a2b4c6d8f0a1b3\";tag=\"wimse-workload-to-workload\";wimse-req-nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\"",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": null,
+      "actual_stage": null,
+      "expected_code": null,
+      "actual_code": null,
+      "cascade_stages": [],
+      "stage_status": "not_applicable",
+      "signature_base": "\"@status\": 404\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWIta2V5Iiwia3R5IjoiT0tQIiwieCI6IjRqVkF6Z0VQTzVuLTZqdWpTaXlRTUU1dC10SXpaQXBiaFI1Y1RQb2VkSUkifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1iLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0IifQ.iBAAT-2xF6Polfa49cDu4THgh3zhCdbAitBM5JIgxuuCEdbjMKglKVskt7E78jdE42i3FMMP9-Lw0PLRXwXaBQ\n\"content-type\": text/plain\n\"content-digest\": sha-256=:uJC3qmCc7n6/6w4N2I0vAfj1cd/hTOAhxLEYXmPbNno=:\n\"@method\";req: GET\n\"@path\";req: /gimme-ice-cream\n\"@query\";req: ?flavor=vanilla\n\"@signature-params\": (\"@status\" \"workload-identity-token\" \"content-type\" \"content-digest\" \"@method\";req \"@path\";req \"@query\";req);created=1795000002;expires=1795000302;nonce=\"2b8e4f0a9d1c3756e0a2b4c6d8f0a1b3\";tag=\"wimse-workload-to-workload\";wimse-req-nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\"",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=pass; CRYPTO=pass; AUD=skip; BINDING=pass; WINDOW=pass",
+      "case_ref": {
+        "id": "P-02",
+        "flags": [
+          "no_attack_family",
+          "message_level",
+          "all_pass"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3, 3.4, 3.5",
+          "quote": "none-in-entry"
+        }
+      ]
+    },
+    {
+      "id": "P-03",
+      "kind": "positive",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "ACCEPT",
+      "actual_outcome": "ACCEPT",
+      "evaluations": [
+        {
+          "evaluation_id": "P-03@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "ACCEPT",
+          "actual_outcome": "ACCEPT",
+          "failure_stage": null,
+          "failure_code": null,
+          "signature_base": "\"@method\": POST\n\"@path\": /inventory/cones\n\"@query\": ?\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVTMjU2IiwiY3J2IjoiUC0yNTYiLCJraWQiOiJ2ZWMtYy1rZXkiLCJrdHkiOiJFQyIsIngiOiJqWmpmVUJRZ0QxbDlSX2xtNG56bzFyUDgycEdWREJ4SEQ2WW1Pb194b0NvIiwieSI6IkNCR3Y5YjhoQi1sMG1vdjlybHUyMjNnLXZORV9TcXVDQzJJaFBpMkl3ZUUifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1jLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0MifQ.8-bmHNavOVSxyr2hAtnKfrC-kdm5L4XMP4n1cGGMLh5DjSPmdjTWkpKtTO9tPZfKMIfLVC7xGaDvoJXUdizGCg\n\"content-type\": application/json\n\"content-digest\": sha-256=:TzKXT0tUEfiTFkjRzwE8nCFnQljMuX5xwJaJgJCp+1g=:\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\" \"content-type\" \"content-digest\");created=1795000000;expires=1795000300;nonce=\"c51d7a2e8f093b46a5c1d2e3f4a5b6c7\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/inventory/cones\"",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": null,
+      "actual_stage": null,
+      "expected_code": null,
+      "actual_code": null,
+      "cascade_stages": [],
+      "stage_status": "not_applicable",
+      "signature_base": "\"@method\": POST\n\"@path\": /inventory/cones\n\"@query\": ?\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVTMjU2IiwiY3J2IjoiUC0yNTYiLCJraWQiOiJ2ZWMtYy1rZXkiLCJrdHkiOiJFQyIsIngiOiJqWmpmVUJRZ0QxbDlSX2xtNG56bzFyUDgycEdWREJ4SEQ2WW1Pb194b0NvIiwieSI6IkNCR3Y5YjhoQi1sMG1vdjlybHUyMjNnLXZORV9TcXVDQzJJaFBpMkl3ZUUifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1jLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0MifQ.8-bmHNavOVSxyr2hAtnKfrC-kdm5L4XMP4n1cGGMLh5DjSPmdjTWkpKtTO9tPZfKMIfLVC7xGaDvoJXUdizGCg\n\"content-type\": application/json\n\"content-digest\": sha-256=:TzKXT0tUEfiTFkjRzwE8nCFnQljMuX5xwJaJgJCp+1g=:\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\" \"content-type\" \"content-digest\");created=1795000000;expires=1795000300;nonce=\"c51d7a2e8f093b46a5c1d2e3f4a5b6c7\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/inventory/cones\"",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=pass; CRYPTO=pass; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "P-03",
+        "flags": [
+          "no_attack_family",
+          "message_level",
+          "all_pass"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3, 3.1",
+          "quote": "none-in-entry"
+        }
+      ]
+    },
+    {
+      "id": "P-04",
+      "kind": "positive",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "ACCEPT",
+      "actual_outcome": "ACCEPT",
+      "evaluations": [
+        {
+          "evaluation_id": "P-04@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "ACCEPT",
+          "actual_outcome": "ACCEPT",
+          "failure_stage": null,
+          "failure_code": null,
+          "signature_base": "\"@method\": CONNECT\n\"@authority\": svcb.example.com\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@authority\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"9a0b1c2d3e4f5061728394a5b6c7d8e9\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com\"",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": null,
+      "actual_stage": null,
+      "expected_code": null,
+      "actual_code": null,
+      "cascade_stages": [],
+      "stage_status": "not_applicable",
+      "signature_base": "\"@method\": CONNECT\n\"@authority\": svcb.example.com\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@authority\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"9a0b1c2d3e4f5061728394a5b6c7d8e9\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com\"",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=pass; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "P-04",
+        "flags": [
+          "no_attack_family",
+          "message_level",
+          "all_pass"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3（CONNECT 例外）",
+          "quote": "none-in-entry"
+        },
+        {
+          "doc": "RFC 9421",
+          "sec": "2.2.3",
+          "quote_head": "the default port",
+          "quote_tail": "port is omitted",
+          "quote_loc": "§0 总账 K1 行"
+        }
+      ]
+    },
+    {
+      "id": "P-05",
+      "kind": "positive",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "ACCEPT",
+      "actual_outcome": "ACCEPT",
+      "evaluations": [
+        {
+          "evaluation_id": "P-05@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "ACCEPT",
+          "actual_outcome": "ACCEPT",
+          "failure_stage": null,
+          "failure_code": null,
+          "signature_base": "\"@method\": GET\n\"@path\": /status\n\"@query\": ?\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"13579bdf2468ace013579bdf2468ace0\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/status\"",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": null,
+      "actual_stage": null,
+      "expected_code": null,
+      "actual_code": null,
+      "cascade_stages": [],
+      "stage_status": "not_applicable",
+      "signature_base": "\"@method\": GET\n\"@path\": /status\n\"@query\": ?\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"13579bdf2468ace013579bdf2468ace0\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/status\"",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=pass; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "P-05",
+        "flags": [
+          "no_attack_family",
+          "message_level",
+          "all_pass"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "@query is included even",
+          "quote_tail": "its value is ?"
+        }
+      ]
+    },
+    {
+      "id": "P-06",
+      "kind": "positive",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "ACCEPT",
+      "actual_outcome": "ACCEPT",
+      "evaluations": [
+        {
+          "evaluation_id": "P-06@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "ACCEPT",
+          "actual_outcome": "ACCEPT",
+          "failure_stage": null,
+          "failure_code": null,
+          "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"f0e1d2c3b4a5968778695a4b3c2d1e0f\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\"",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": null,
+      "actual_stage": null,
+      "expected_code": null,
+      "actual_code": null,
+      "cascade_stages": [],
+      "stage_status": "not_applicable",
+      "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"f0e1d2c3b4a5968778695a4b3c2d1e0f\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\"",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=pass; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "P-06",
+        "flags": [
+          "no_attack_family",
+          "message_level",
+          "all_pass"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "recipients MUST use that",
+          "quote_tail": "NOT choose by label"
+        }
+      ]
+    },
+    {
+      "id": "N-01",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "REJECT",
+      "actual_outcome": "REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-01@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "COVERAGE",
+          "failure_code": "E_COVERAGE_MISSING",
+          "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "COVERAGE",
+      "actual_stage": "COVERAGE",
+      "expected_code": "E_COVERAGE_MISSING",
+      "actual_code": "E_COVERAGE_MISSING",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=fail/E_COVERAGE_MISSING: required component(s) not signed: @query; BASE=pass; DIGEST=skip; CRYPTO=fail/E_SIGNATURE_INVALID: signature does not verify under the cnf-bound key; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "N-01",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "COVERAGE"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "The following derived components",
+          "quote_tail": "@method, @path, @query"
+        }
+      ]
+    },
+    {
+      "id": "N-02",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "REJECT",
+      "actual_outcome": "REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-02@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "COVERAGE",
+          "failure_code": "E_COVERAGE_FORBIDDEN",
+          "signature_base": null,
+          "signature_base_unavailable_reason": "error",
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "COVERAGE",
+      "actual_stage": "COVERAGE",
+      "expected_code": "E_COVERAGE_FORBIDDEN",
+      "actual_code": "E_COVERAGE_FORBIDDEN",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": null,
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=fail/E_COVERAGE_FORBIDDEN: component(s) that MUST NOT be signed are signed: @path; BASE=fail/E_BASE_COMPONENT: @path cannot be derived for a CONNECT request; DIGEST=skip; CRYPTO=blocked; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "N-02",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "COVERAGE"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "For a CONNECT request,",
+          "quote_tail": "cover @path or @query"
+        }
+      ]
+    },
+    {
+      "id": "N-03",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "REJECT",
+      "actual_outcome": "REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-03@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "COVERAGE",
+          "failure_code": "E_DIGEST_MISSING",
+          "signature_base": "\"@method\": POST\n\"@path\": /inventory/cones\n\"@query\": ?\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVTMjU2IiwiY3J2IjoiUC0yNTYiLCJraWQiOiJ2ZWMtYy1rZXkiLCJrdHkiOiJFQyIsIngiOiJqWmpmVUJRZ0QxbDlSX2xtNG56bzFyUDgycEdWREJ4SEQ2WW1Pb194b0NvIiwieSI6IkNCR3Y5YjhoQi1sMG1vdjlybHUyMjNnLXZORV9TcXVDQzJJaFBpMkl3ZUUifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1jLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0MifQ.8-bmHNavOVSxyr2hAtnKfrC-kdm5L4XMP4n1cGGMLh5DjSPmdjTWkpKtTO9tPZfKMIfLVC7xGaDvoJXUdizGCg\n\"content-type\": application/json\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\" \"content-type\");created=1795000000;expires=1795000300;nonce=\"c51d7a2e8f093b46a5c1d2e3f4a5b6c7\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/inventory/cones\"",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "COVERAGE",
+      "actual_stage": "COVERAGE",
+      "expected_code": "E_DIGEST_MISSING",
+      "actual_code": "E_DIGEST_MISSING",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": "\"@method\": POST\n\"@path\": /inventory/cones\n\"@query\": ?\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVTMjU2IiwiY3J2IjoiUC0yNTYiLCJraWQiOiJ2ZWMtYy1rZXkiLCJrdHkiOiJFQyIsIngiOiJqWmpmVUJRZ0QxbDlSX2xtNG56bzFyUDgycEdWREJ4SEQ2WW1Pb194b0NvIiwieSI6IkNCR3Y5YjhoQi1sMG1vdjlybHUyMjNnLXZORV9TcXVDQzJJaFBpMkl3ZUUifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1jLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0MifQ.8-bmHNavOVSxyr2hAtnKfrC-kdm5L4XMP4n1cGGMLh5DjSPmdjTWkpKtTO9tPZfKMIfLVC7xGaDvoJXUdizGCg\n\"content-type\": application/json\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\" \"content-type\");created=1795000000;expires=1795000300;nonce=\"c51d7a2e8f093b46a5c1d2e3f4a5b6c7\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/inventory/cones\"",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=fail/E_DIGEST_MISSING: message has a body but no Content-Digest header (section 3); BASE=pass; DIGEST=skip; CRYPTO=fail/E_SIGNATURE_INVALID: signature does not verify under the cnf-bound key; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "N-03",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "COVERAGE"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "if the request or",
+          "quote_tail": "verify) a Content-Digest header"
+        }
+      ]
+    },
+    {
+      "id": "N-04",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "REJECT",
+      "actual_outcome": "REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-04@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "DIGEST",
+          "failure_code": "E_DIGEST_MISMATCH",
+          "signature_base": "\"@method\": POST\n\"@path\": /inventory/cones\n\"@query\": ?\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVTMjU2IiwiY3J2IjoiUC0yNTYiLCJraWQiOiJ2ZWMtYy1rZXkiLCJrdHkiOiJFQyIsIngiOiJqWmpmVUJRZ0QxbDlSX2xtNG56bzFyUDgycEdWREJ4SEQ2WW1Pb194b0NvIiwieSI6IkNCR3Y5YjhoQi1sMG1vdjlybHUyMjNnLXZORV9TcXVDQzJJaFBpMkl3ZUUifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1jLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0MifQ.8-bmHNavOVSxyr2hAtnKfrC-kdm5L4XMP4n1cGGMLh5DjSPmdjTWkpKtTO9tPZfKMIfLVC7xGaDvoJXUdizGCg\n\"content-type\": application/json\n\"content-digest\": sha-256=:TzKXT0tUEfiTFkjRzwE8nCFnQljMuX5xwJaJgJCp+1g=:\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\" \"content-type\" \"content-digest\");created=1795000000;expires=1795000300;nonce=\"c51d7a2e8f093b46a5c1d2e3f4a5b6c7\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/inventory/cones\"",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "DIGEST",
+      "actual_stage": "DIGEST",
+      "expected_code": "E_DIGEST_MISMATCH",
+      "actual_code": "E_DIGEST_MISMATCH",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": "\"@method\": POST\n\"@path\": /inventory/cones\n\"@query\": ?\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVTMjU2IiwiY3J2IjoiUC0yNTYiLCJraWQiOiJ2ZWMtYy1rZXkiLCJrdHkiOiJFQyIsIngiOiJqWmpmVUJRZ0QxbDlSX2xtNG56bzFyUDgycEdWREJ4SEQ2WW1Pb194b0NvIiwieSI6IkNCR3Y5YjhoQi1sMG1vdjlybHUyMjNnLXZORV9TcXVDQzJJaFBpMkl3ZUUifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1jLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0MifQ.8-bmHNavOVSxyr2hAtnKfrC-kdm5L4XMP4n1cGGMLh5DjSPmdjTWkpKtTO9tPZfKMIfLVC7xGaDvoJXUdizGCg\n\"content-type\": application/json\n\"content-digest\": sha-256=:TzKXT0tUEfiTFkjRzwE8nCFnQljMuX5xwJaJgJCp+1g=:\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\" \"content-type\" \"content-digest\");created=1795000000;expires=1795000300;nonce=\"c51d7a2e8f093b46a5c1d2e3f4a5b6c7\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/inventory/cones\"",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=fail/E_DIGEST_MISMATCH: recomputed sha-256 digest of the received body does not match the header; CRYPTO=pass; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "N-04",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "DIGEST"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "the receiver MUST compute",
+          "quote_tail": "Content-Digest value provided"
+        }
+      ]
+    },
+    {
+      "id": "N-05",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "REJECT",
+      "actual_outcome": "REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-05@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "PARAMS",
+          "failure_code": "E_PARAM_MISSING",
+          "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "PARAMS",
+      "actual_stage": "PARAMS",
+      "expected_code": "E_PARAM_MISSING",
+      "actual_code": "E_PARAM_MISSING",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=fail/E_PARAM_MISSING: required parameter(s) missing: expires; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=fail/E_SIGNATURE_INVALID: signature does not verify under the cnf-bound key; AUD=pass; BINDING=skip; WINDOW=blocked",
+      "case_ref": {
+        "id": "N-05",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "PARAMS"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "the following signature parameters",
+          "quote_tail": "created, expires, nonce, tag"
+        }
+      ]
+    },
+    {
+      "id": "N-06",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "REJECT",
+      "actual_outcome": "REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-06@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "PARAMS",
+          "failure_code": "E_PARAM_FORBIDDEN",
+          "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response;keyid=\"vec-a-key\"",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "PARAMS",
+      "actual_stage": "PARAMS",
+      "expected_code": "E_PARAM_FORBIDDEN",
+      "actual_code": "E_PARAM_FORBIDDEN",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response;keyid=\"vec-a-key\"",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=fail/E_PARAM_FORBIDDEN: parameter(s) that MUST NOT be used are present: keyid; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=pass; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "N-06",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "PARAMS"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "The following signature parameters",
+          "quote_tail": "NOT be used: keyid"
+        }
+      ]
+    },
+    {
+      "id": "N-07",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "REJECT",
+      "actual_outcome": "REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-07@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "PARAMS",
+          "failure_code": "E_PARAM_FORBIDDEN",
+          "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response;alg=\"ed25519\"",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "PARAMS",
+      "actual_stage": "PARAMS",
+      "expected_code": "E_PARAM_FORBIDDEN",
+      "actual_code": "E_PARAM_FORBIDDEN",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response;alg=\"ed25519\"",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=fail/E_PARAM_FORBIDDEN: parameter(s) that MUST NOT be used are present: alg; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=pass; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "N-07",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "PARAMS"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3, 3.1",
+          "quote_head": "The alg signature parameter",
+          "quote_tail": "MUST NOT be used"
+        }
+      ]
+    },
+    {
+      "id": "N-08",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "REJECT",
+      "actual_outcome": "REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-08@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "SELECT",
+          "failure_code": "E_TAG_AMBIGUOUS",
+          "signature_base": null,
+          "signature_base_unavailable_reason": "ambiguous_signature",
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "SELECT",
+      "actual_stage": "SELECT",
+      "expected_code": "E_TAG_AMBIGUOUS",
+      "actual_code": "E_TAG_AMBIGUOUS",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": null,
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=fail/E_TAG_AMBIGUOUS: 2 signatures carry tag='wimse-workload-to-workload': ['sig1', 'sig2']; PARAMS=blocked; COVERAGE=blocked; BASE=blocked; DIGEST=skip; CRYPTO=blocked; AUD=blocked; BINDING=skip; WINDOW=blocked",
+      "case_ref": {
+        "id": "N-08",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "SELECT"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "If more than one",
+          "quote_tail": "MUST reject the message"
+        }
+      ]
+    },
+    {
+      "id": "N-09",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "REJECT",
+      "actual_outcome": "REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-09@T0+3600",
+          "verify_time_anchor": "T0+3600",
+          "verify_time_unix": 1795003600,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "WIT",
+          "failure_code": "E_WIT_EXP",
+          "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "WINDOW",
+      "actual_stage": "WIT",
+      "expected_code": "E_WINDOW_OUTSIDE",
+      "actual_code": "E_WIT_EXP",
+      "cascade_stages": [],
+      "stage_status": "stage_divergent",
+      "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=fail/E_WIT_EXP: WIT expired: exp 1795003600 is not after verify_time 1795003600; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=blocked; AUD=pass; BINDING=skip; WINDOW=fail/E_WINDOW_OUTSIDE: verification time 1795003600 outside [1795000000, 1795000300]",
+      "case_ref": {
+        "id": "N-09",
+        "flags": [
+          "family_3_validity_window",
+          "message_level",
+          "WINDOW"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "Recipients MUST reject signatures",
+          "quote_tail": "validity time window"
+        }
+      ]
+    },
+    {
+      "id": "N-09b",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "contrast",
+      "subject": null,
+      "expected_outcome": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "actual_outcome": [
+        "ACCEPT",
+        "REJECT"
+      ],
+      "evaluations": [
+        {
+          "evaluation_id": "N-09b@T0+300",
+          "verify_time_anchor": "T0+300",
+          "verify_time_unix": 1795000300,
+          "recipient_role": "server",
+          "expected_outcome": "ACCEPT",
+          "actual_outcome": "ACCEPT",
+          "failure_stage": null,
+          "failure_code": null,
+          "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        },
+        {
+          "evaluation_id": "N-09b@T0+301",
+          "verify_time_anchor": "T0+301",
+          "verify_time_unix": 1795000301,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "WINDOW",
+          "failure_code": "E_WINDOW_OUTSIDE",
+          "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "WINDOW",
+      "actual_stage": "WINDOW",
+      "expected_code": "E_WINDOW_OUTSIDE",
+      "actual_code": "E_WINDOW_OUTSIDE",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\";wimse-sign-response",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=pass; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "N-09b",
+        "flags": [
+          "family_3_validity_window",
+          "message_level",
+          "WINDOW"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "Recipients MUST reject signatures",
+          "quote_tail": "validity time window"
+        }
+      ]
+    },
+    {
+      "id": "N-10",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "REJECT",
+      "actual_outcome": "REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-10@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "AUD",
+          "failure_code": "E_AUD_MISMATCH",
+          "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream/\";wimse-sign-response",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "AUD",
+      "actual_stage": "AUD",
+      "expected_code": "E_AUD_MISMATCH",
+      "actual_code": "E_AUD_MISMATCH",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream/\";wimse-sign-response",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=pass; AUD=fail/E_AUD_MISMATCH: wimse-aud 'https://svcb.example.com/gimme-ice-cream/' is not in the trusted configuration (simple string comparison, no normalization); BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "N-10",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "AUD"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3.2",
+          "quote_head": "The recipient MUST verify",
+          "quote_tail": "of RFC 3986 §6.2.1"
+        }
+      ]
+    },
+    {
+      "id": "N-11",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "REJECT",
+      "actual_outcome": "REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-11@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "PARAMS",
+          "failure_code": "E_PARAM_MISSING",
+          "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-sign-response",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "PARAMS",
+      "actual_stage": "PARAMS",
+      "expected_code": "E_PARAM_MISSING",
+      "actual_code": "E_PARAM_MISSING",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"7f3a9c1e5b284d06a1f4e8c2b6d50937\";tag=\"wimse-workload-to-workload\";wimse-sign-response",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=fail/E_PARAM_MISSING: required parameter(s) missing: wimse-aud; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=pass; AUD=blocked; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "N-11",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "PARAMS"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "For requests only, the",
+          "quote_tail": "be included: wimse-aud"
+        }
+      ]
+    },
+    {
+      "id": "N-12",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "CLIENT_REJECT",
+      "actual_outcome": "CLIENT_REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-12@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "client",
+          "expected_outcome": "CLIENT_REJECT",
+          "actual_outcome": "CLIENT_REJECT",
+          "failure_stage": "PARAMS",
+          "failure_code": "E_REQNONCE_MISSING",
+          "signature_base": "\"@status\": 404\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWIta2V5Iiwia3R5IjoiT0tQIiwieCI6IjRqVkF6Z0VQTzVuLTZqdWpTaXlRTUU1dC10SXpaQXBiaFI1Y1RQb2VkSUkifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1iLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0IifQ.iBAAT-2xF6Polfa49cDu4THgh3zhCdbAitBM5JIgxuuCEdbjMKglKVskt7E78jdE42i3FMMP9-Lw0PLRXwXaBQ\n\"content-type\": text/plain\n\"content-digest\": sha-256=:uJC3qmCc7n6/6w4N2I0vAfj1cd/hTOAhxLEYXmPbNno=:\n\"@method\";req: GET\n\"@path\";req: /gimme-ice-cream\n\"@query\";req: ?flavor=vanilla\n\"@signature-params\": (\"@status\" \"workload-identity-token\" \"content-type\" \"content-digest\" \"@method\";req \"@path\";req \"@query\";req);created=1795000002;expires=1795000302;nonce=\"2b8e4f0a9d1c3756e0a2b4c6d8f0a1b3\";tag=\"wimse-workload-to-workload\"",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "PARAMS",
+      "actual_stage": "PARAMS",
+      "expected_code": "E_REQNONCE_MISSING",
+      "actual_code": "E_REQNONCE_MISSING",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": "\"@status\": 404\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWIta2V5Iiwia3R5IjoiT0tQIiwieCI6IjRqVkF6Z0VQTzVuLTZqdWpTaXlRTUU1dC10SXpaQXBiaFI1Y1RQb2VkSUkifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1iLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0IifQ.iBAAT-2xF6Polfa49cDu4THgh3zhCdbAitBM5JIgxuuCEdbjMKglKVskt7E78jdE42i3FMMP9-Lw0PLRXwXaBQ\n\"content-type\": text/plain\n\"content-digest\": sha-256=:uJC3qmCc7n6/6w4N2I0vAfj1cd/hTOAhxLEYXmPbNno=:\n\"@method\";req: GET\n\"@path\";req: /gimme-ice-cream\n\"@query\";req: ?flavor=vanilla\n\"@signature-params\": (\"@status\" \"workload-identity-token\" \"content-type\" \"content-digest\" \"@method\";req \"@path\";req \"@query\";req);created=1795000002;expires=1795000302;nonce=\"2b8e4f0a9d1c3756e0a2b4c6d8f0a1b3\";tag=\"wimse-workload-to-workload\"",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=fail/E_REQNONCE_MISSING: signed response does not carry wimse-req-nonce (section 3.4); COVERAGE=pass; BASE=pass; DIGEST=pass; CRYPTO=pass; AUD=skip; BINDING=blocked; WINDOW=pass",
+      "case_ref": {
+        "id": "N-12",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "PARAMS"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3.4",
+          "quote_head": "Every signed response MUST",
+          "quote_tail": "MUST include wimse-req-nonce"
+        }
+      ]
+    },
+    {
+      "id": "N-13",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "CLIENT_REJECT",
+      "actual_outcome": "CLIENT_REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-13@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "client",
+          "expected_outcome": "CLIENT_REJECT",
+          "actual_outcome": "CLIENT_REJECT",
+          "failure_stage": "BINDING",
+          "failure_code": "E_REQNONCE_MISMATCH",
+          "signature_base": "\"@status\": 404\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWIta2V5Iiwia3R5IjoiT0tQIiwieCI6IjRqVkF6Z0VQTzVuLTZqdWpTaXlRTUU1dC10SXpaQXBiaFI1Y1RQb2VkSUkifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1iLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0IifQ.iBAAT-2xF6Polfa49cDu4THgh3zhCdbAitBM5JIgxuuCEdbjMKglKVskt7E78jdE42i3FMMP9-Lw0PLRXwXaBQ\n\"content-type\": text/plain\n\"content-digest\": sha-256=:uJC3qmCc7n6/6w4N2I0vAfj1cd/hTOAhxLEYXmPbNno=:\n\"@method\";req: GET\n\"@path\";req: /gimme-ice-cream\n\"@query\";req: ?flavor=vanilla\n\"@signature-params\": (\"@status\" \"workload-identity-token\" \"content-type\" \"content-digest\" \"@method\";req \"@path\";req \"@query\";req);created=1795000002;expires=1795000302;nonce=\"2b8e4f0a9d1c3756e0a2b4c6d8f0a1b3\";tag=\"wimse-workload-to-workload\";wimse-req-nonce=\"00000000000000000000000000000000\"",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "BINDING",
+      "actual_stage": "BINDING",
+      "expected_code": "E_REQNONCE_MISMATCH",
+      "actual_code": "E_REQNONCE_MISMATCH",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": "\"@status\": 404\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWIta2V5Iiwia3R5IjoiT0tQIiwieCI6IjRqVkF6Z0VQTzVuLTZqdWpTaXlRTUU1dC10SXpaQXBiaFI1Y1RQb2VkSUkifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1iLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0IifQ.iBAAT-2xF6Polfa49cDu4THgh3zhCdbAitBM5JIgxuuCEdbjMKglKVskt7E78jdE42i3FMMP9-Lw0PLRXwXaBQ\n\"content-type\": text/plain\n\"content-digest\": sha-256=:uJC3qmCc7n6/6w4N2I0vAfj1cd/hTOAhxLEYXmPbNno=:\n\"@method\";req: GET\n\"@path\";req: /gimme-ice-cream\n\"@query\";req: ?flavor=vanilla\n\"@signature-params\": (\"@status\" \"workload-identity-token\" \"content-type\" \"content-digest\" \"@method\";req \"@path\";req \"@query\";req);created=1795000002;expires=1795000302;nonce=\"2b8e4f0a9d1c3756e0a2b4c6d8f0a1b3\";tag=\"wimse-workload-to-workload\";wimse-req-nonce=\"00000000000000000000000000000000\"",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=pass; CRYPTO=pass; AUD=skip; BINDING=fail/E_REQNONCE_MISMATCH: wimse-req-nonce does not equal the nonce of the corresponding request; WINDOW=pass",
+      "case_ref": {
+        "id": "N-13",
+        "flags": [
+          "family_4_binding_scope",
+          "message_level",
+          "BINDING"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3.5",
+          "quote_head": "the client MUST verify",
+          "quote_tail": "the corresponding request"
+        }
+      ]
+    },
+    {
+      "id": "N-14",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "CLIENT_REJECT",
+      "actual_outcome": "CLIENT_REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-14@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "client",
+          "expected_outcome": "CLIENT_REJECT",
+          "actual_outcome": "CLIENT_REJECT",
+          "failure_stage": "BINDING",
+          "failure_code": "E_RESPONSE_UNSIGNED",
+          "signature_base": null,
+          "signature_base_unavailable_reason": "unsigned",
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "BINDING",
+      "actual_stage": "BINDING",
+      "expected_code": "E_RESPONSE_UNSIGNED",
+      "actual_code": "E_RESPONSE_UNSIGNED",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": null,
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=skip; PARAMS=skip; COVERAGE=skip; BASE=skip; DIGEST=skip; CRYPTO=skip; AUD=skip; BINDING=fail/E_RESPONSE_UNSIGNED: request carried wimse-sign-response=true but the response is unsigned; WINDOW=skip",
+      "case_ref": {
+        "id": "N-14",
+        "flags": [
+          "family_4_binding_scope",
+          "message_level",
+          "BINDING"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3.5",
+          "quote_head": "The client MUST reject",
+          "quote_tail": "Boolean value true"
+        }
+      ]
+    },
+    {
+      "id": "N-15",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "REJECT",
+      "actual_outcome": "REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-15@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "server",
+          "expected_outcome": "REJECT",
+          "actual_outcome": "REJECT",
+          "failure_stage": "CRYPTO",
+          "failure_code": "E_SIGNATURE_INVALID",
+          "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"abcdef0123456789abcdef0123456789\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\"",
+          "signature_base_unavailable_reason": null,
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "CRYPTO",
+      "actual_stage": "CRYPTO",
+      "expected_code": "E_ALG_BINDING",
+      "actual_code": "E_SIGNATURE_INVALID",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": "\"@method\": GET\n\"@path\": /gimme-ice-cream\n\"@query\": ?flavor=vanilla\n\"workload-identity-token\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\n\"@signature-params\": (\"@method\" \"@path\" \"@query\" \"workload-identity-token\");created=1795000000;expires=1795000300;nonce=\"abcdef0123456789abcdef0123456789\";tag=\"wimse-workload-to-workload\";wimse-aud=\"https://svcb.example.com/gimme-ice-cream\"",
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=fail/E_SIGNATURE_INVALID: signature does not verify under the cnf-bound key; AUD=pass; BINDING=skip; WINDOW=pass",
+      "case_ref": {
+        "id": "N-15",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "CRYPTO"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3.1",
+          "quote_head": "Recipients MUST verify the",
+          "quote_tail": "is not acceptable"
+        }
+      ]
+    },
+    {
+      "id": "N-21",
+      "kind": "negative-message",
+      "record": "evaluation",
+      "mode": "oracle",
+      "subject": null,
+      "expected_outcome": "CLIENT_REJECT",
+      "actual_outcome": "CLIENT_REJECT",
+      "evaluations": [
+        {
+          "evaluation_id": "N-21@T0+60",
+          "verify_time_anchor": "T0+60",
+          "verify_time_unix": 1795000060,
+          "recipient_role": "client",
+          "expected_outcome": "CLIENT_REJECT",
+          "actual_outcome": "CLIENT_REJECT",
+          "failure_stage": "COVERAGE",
+          "failure_code": "E_COVERAGE_FORBIDDEN",
+          "signature_base": null,
+          "signature_base_unavailable_reason": "error",
+          "error": null,
+          "agrees": true
+        }
+      ],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": "COVERAGE",
+      "actual_stage": "COVERAGE",
+      "expected_code": "E_COVERAGE_FORBIDDEN",
+      "actual_code": "E_COVERAGE_FORBIDDEN",
+      "cascade_stages": [],
+      "stage_status": "stage_match",
+      "signature_base": null,
+      "signature_base_not_reported": false,
+      "error": null,
+      "notes": "CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=fail/E_COVERAGE_FORBIDDEN: component(s) that MUST NOT be signed are signed: @path;req; BASE=fail/E_BASE_COMPONENT: @path cannot be derived for a CONNECT request; DIGEST=pass; CRYPTO=blocked; AUD=skip; BINDING=pass; WINDOW=pass",
+      "case_ref": {
+        "id": "N-21",
+        "flags": [
+          "family_2_coverage_and_parameters",
+          "message_level",
+          "COVERAGE"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "When the signed response",
+          "quote_tail": "cover @path;req or @query;req"
+        }
+      ]
+    },
+    {
+      "id": "N-16",
+      "kind": "negative-behavior",
+      "record": "probe",
+      "mode": "probe",
+      "subject": "sender",
+      "failure_condition": "NONCONFORMANT",
+      "expected_outcome": "CONFORMANT",
+      "actual_outcome": "NOT_COVERED",
+      "evaluations": [],
+      "passed": false,
+      "verdict": "not_covered",
+      "expected_stage": null,
+      "actual_stage": null,
+      "expected_code": "E_ENTROPY",
+      "actual_code": null,
+      "cascade_stages": [],
+      "stage_status": "not_applicable",
+      "signature_base": null,
+      "signature_base_not_reported": false,
+      "evidence": {
+        "vector_id": "N-16",
+        "role": "sender",
+        "outcome": "NOT_COVERED",
+        "procedure_version": null,
+        "sample_size": null,
+        "stimulus_manifest": null,
+        "observed": null,
+        "evidence_pointer": null,
+        "evidence_sha256": null,
+        "evidence_level": null,
+        "notes": "no sender surface: the subject is a verification library",
+        "error": null
+      },
+      "error": null,
+      "notes": "no sender surface: the subject is a verification library",
+      "case_ref": {
+        "id": "N-16",
+        "flags": [
+          "no_attack_family",
+          "probe_sender",
+          "probe_no_stage"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "the nonce MUST contain",
+          "quote_tail": "64 bits of entropy"
+        }
+      ]
+    },
+    {
+      "id": "N-17",
+      "kind": "negative-behavior",
+      "record": "probe",
+      "mode": "probe",
+      "subject": "server",
+      "failure_condition": "NONCONFORMANT",
+      "expected_outcome": "CONFORMANT",
+      "actual_outcome": "NOT_COVERED",
+      "evaluations": [],
+      "passed": false,
+      "verdict": "not_covered",
+      "expected_stage": null,
+      "actual_stage": null,
+      "expected_code": "E_ERROR_SURFACE",
+      "actual_code": null,
+      "cascade_stages": [],
+      "stage_status": "not_applicable",
+      "signature_base": null,
+      "signature_base_not_reported": false,
+      "evidence": {
+        "vector_id": "N-17",
+        "role": "server",
+        "outcome": "NOT_COVERED",
+        "procedure_version": null,
+        "sample_size": null,
+        "stimulus_manifest": null,
+        "observed": null,
+        "evidence_pointer": null,
+        "evidence_sha256": null,
+        "evidence_level": null,
+        "notes": "no server surface: the subject is a verification library",
+        "error": null
+      },
+      "error": null,
+      "notes": "no server surface: the subject is a verification library",
+      "case_ref": {
+        "id": "N-17",
+        "flags": [
+          "no_attack_family",
+          "probe_server",
+          "probe_no_stage"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3.6",
+          "quote_head": "The server MUST NOT",
+          "quote_tail": "which check failed"
+        }
+      ]
+    },
+    {
+      "id": "N-18",
+      "kind": "negative-behavior",
+      "record": "probe",
+      "mode": "probe",
+      "subject": "server",
+      "failure_condition": "NONCONFORMANT",
+      "expected_outcome": "CONFORMANT",
+      "actual_outcome": "NOT_COVERED",
+      "evaluations": [],
+      "passed": false,
+      "verdict": "not_covered",
+      "expected_stage": null,
+      "actual_stage": null,
+      "expected_code": "E_UNSIGNED_SUCCESS",
+      "actual_code": null,
+      "cascade_stages": [],
+      "stage_status": "not_applicable",
+      "signature_base": null,
+      "signature_base_not_reported": false,
+      "evidence": {
+        "vector_id": "N-18",
+        "role": "server",
+        "outcome": "NOT_COVERED",
+        "procedure_version": null,
+        "sample_size": null,
+        "stimulus_manifest": null,
+        "observed": null,
+        "evidence_pointer": null,
+        "evidence_sha256": null,
+        "evidence_level": null,
+        "notes": "no server surface: the subject is a verification library",
+        "error": null
+      },
+      "error": null,
+      "notes": "no server surface: the subject is a verification library",
+      "case_ref": {
+        "id": "N-18",
+        "flags": [
+          "no_attack_family",
+          "probe_server",
+          "probe_no_stage"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3.5, 3.6",
+          "quote_head": "it MUST NOT return",
+          "quote_tail": "MUST return an error"
+        }
+      ]
+    },
+    {
+      "id": "N-19",
+      "kind": "negative-behavior",
+      "record": "probe",
+      "mode": "probe",
+      "subject": "sender",
+      "failure_condition": "NONCONFORMANT",
+      "expected_outcome": "CONFORMANT",
+      "actual_outcome": "NOT_COVERED",
+      "evaluations": [],
+      "passed": false,
+      "verdict": "not_covered",
+      "expected_stage": null,
+      "actual_stage": null,
+      "expected_code": "E_ACCEPT_SIG_WEAK",
+      "actual_code": null,
+      "cascade_stages": [],
+      "stage_status": "not_applicable",
+      "signature_base": null,
+      "signature_base_not_reported": false,
+      "evidence": {
+        "vector_id": "N-19",
+        "role": "sender",
+        "outcome": "NOT_COVERED",
+        "procedure_version": null,
+        "sample_size": null,
+        "stimulus_manifest": null,
+        "observed": null,
+        "evidence_pointer": null,
+        "evidence_sha256": null,
+        "evidence_level": null,
+        "notes": "no sender surface: the subject is a verification library",
+        "error": null
+      },
+      "error": null,
+      "notes": "no sender surface: the subject is a verification library",
+      "case_ref": {
+        "id": "N-19",
+        "flags": [
+          "no_attack_family",
+          "probe_sender",
+          "probe_no_stage"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3.5",
+          "quote_head": "Accept-Signature MUST NOT be",
+          "quote_tail": "weaker than this profile"
+        }
+      ]
+    },
+    {
+      "id": "N-20",
+      "kind": "negative-behavior",
+      "record": "probe",
+      "mode": "probe",
+      "subject": "verifier",
+      "failure_condition": "NONCONFORMANT",
+      "expected_outcome": "CONFORMANT",
+      "actual_outcome": "NOT_COVERED",
+      "evaluations": [],
+      "passed": false,
+      "verdict": "not_covered",
+      "expected_stage": null,
+      "actual_stage": null,
+      "expected_code": "E_PROCESS_ORDER",
+      "actual_code": null,
+      "cascade_stages": [],
+      "stage_status": "not_applicable",
+      "signature_base": null,
+      "signature_base_not_reported": false,
+      "evidence": {
+        "vector_id": "N-20",
+        "role": "verifier",
+        "outcome": "NOT_COVERED",
+        "procedure_version": null,
+        "sample_size": null,
+        "stimulus_manifest": null,
+        "observed": null,
+        "evidence_pointer": "probe-evidence.json",
+        "evidence_sha256": "b82cd5679580d861e3ef9ccea7071cd349bc6168553bc860e2a8e44f15ad2905",
+        "evidence_level": null,
+        "notes": "ordering half traced (see evidence); the side-effect half has no subject, because a library does no business processing",
+        "error": null
+      },
+      "error": null,
+      "notes": "ordering half traced (see evidence); the side-effect half has no subject, because a library does no business processing",
+      "case_ref": {
+        "id": "N-20",
+        "flags": [
+          "no_attack_family",
+          "probe_verifier",
+          "probe_no_stage"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "Recipients ... MUST validate",
+          "quote_tail": "been fully validated"
+        }
+      ]
+    },
+    {
+      "id": "N-22",
+      "kind": "negative-behavior",
+      "record": "probe",
+      "mode": "probe",
+      "subject": "verifier",
+      "failure_condition": "NONCONFORMANT",
+      "expected_outcome": "CONFORMANT",
+      "actual_outcome": "CONFORMANT",
+      "evaluations": [],
+      "passed": true,
+      "verdict": "pass",
+      "expected_stage": null,
+      "actual_stage": null,
+      "expected_code": "E_SELECTION_BY_LABEL",
+      "actual_code": null,
+      "cascade_stages": [],
+      "stage_status": "not_applicable",
+      "signature_base": null,
+      "signature_base_not_reported": false,
+      "evidence": {
+        "vector_id": "N-22",
+        "role": "verifier",
+        "outcome": "CONFORMANT",
+        "procedure_version": "protocol-v2.3",
+        "sample_size": null,
+        "stimulus_manifest": null,
+        "observed": [
+          {
+            "variant": "published",
+            "message_sha256": "8989b504b824962149468bd10eb45d22ebc3d4a5d7f7bbe8ef174b60841a9aa4",
+            "labels_in_order": [
+              "sig1",
+              "sig2"
+            ],
+            "wimse_tagged": [
+              "sig2"
+            ],
+            "selected": "sig2",
+            "outcome": "ACCEPT",
+            "selected_by_tag": true
+          },
+          {
+            "variant": "member order reversed",
+            "message_sha256": "2c4e8795d184d8bc07313fabc5ef5a42e5c10f2ed34104c19fadf8362d5cdb09",
+            "labels_in_order": [
+              "sig2",
+              "sig1"
+            ],
+            "wimse_tagged": [
+              "sig2"
+            ],
+            "selected": "sig2",
+            "outcome": "ACCEPT",
+            "selected_by_tag": true
+          },
+          {
+            "variant": "labels exchanged",
+            "message_sha256": "38c33219dcc19dd26832a49aae95b707321d5180905c02df0ce734179af22d45",
+            "labels_in_order": [
+              "sig2",
+              "sig1"
+            ],
+            "wimse_tagged": [
+              "sig1"
+            ],
+            "selected": "sig1",
+            "outcome": "ACCEPT",
+            "selected_by_tag": true
+          }
+        ],
+        "evidence_pointer": "probe-evidence.json",
+        "evidence_sha256": "b82cd5679580d861e3ef9ccea7071cd349bc6168553bc860e2a8e44f15ad2905",
+        "evidence_level": "black-box",
+        "notes": null,
+        "error": null
+      },
+      "error": null,
+      "notes": null,
+      "case_ref": {
+        "id": "N-22",
+        "flags": [
+          "no_attack_family",
+          "probe_verifier",
+          "probe_no_stage"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "recipients MUST use that",
+          "quote_tail": "NOT choose by label"
+        }
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "O-1",
+      "record": "observation",
+      "observed_behavior": null,
+      "policy_reading": null,
+      "evidence_pointer": null,
+      "evidence_sha256": null,
+      "reported": false,
+      "notes": null,
+      "error": null,
+      "case_ref": {
+        "id": "O-1",
+        "flags": [
+          "no_attack_family",
+          "observation",
+          "observation_no_stage"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "Recipients MAY maintain a",
+          "quote_tail": "they have already seen"
+        }
+      ]
+    },
+    {
+      "id": "O-2",
+      "record": "observation",
+      "observed_behavior": null,
+      "policy_reading": null,
+      "evidence_pointer": null,
+      "evidence_sha256": null,
+      "reported": false,
+      "notes": null,
+      "error": null,
+      "case_ref": {
+        "id": "O-2",
+        "flags": [
+          "no_attack_family",
+          "observation",
+          "observation_no_stage"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3",
+          "quote_head": "MUST contain at least",
+          "quote_tail": "64 bits of entropy"
+        }
+      ]
+    },
+    {
+      "id": "O-3",
+      "record": "observation",
+      "observed_behavior": null,
+      "policy_reading": null,
+      "evidence_pointer": null,
+      "evidence_sha256": null,
+      "reported": false,
+      "notes": null,
+      "error": null,
+      "case_ref": {
+        "id": "O-3",
+        "flags": [
+          "no_attack_family",
+          "observation",
+          "observation_no_stage"
+        ]
+      },
+      "clauses": [
+        {
+          "doc": "draft-ietf-wimse-http-signature-08",
+          "sec": "3, 5.1",
+          "quote": "none-in-entry"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "footnotes": [
+    "Attack-weighted by design (6 positive / 23 negative); not a balanced set, and no single score is reported.",
+    "Family 1 (signature-base reconstruction) has no primary negative in this set and is listed empty rather than dropped.",
+    "N-09b, the v4 increment, has no independent reproduction on record; independent reproduction attaches to v3 (28 vectors, two implementers), which found two real defects (@query missing '?', P-04 default port), corrected and re-signed.",
+    "Scope: one scheme, WIMSE S2S HTTP signature profile conformance (not RFC 9421 alone, not a general agent-authorisation benchmark).",
+    "Observations are descriptive only and enter no denominator.",
+    "Probe anchors name the failure condition (NONCONFORMANT); a probe passes only as CONFORMANT. Full-set rates appear only when all six probes are covered, and NOT_COVERED is never a pass.",
+    "N-16 black-box pass reads, in fixed words, \"no deterministic failure observed\"; it does not read \"64 bits of entropy measured.\" Non-repetition is weak evidence: 1,000 draws from a true 32-bit space collide with probability only about 0.012%.",
+    "N-20 passes only with both halves: zero side effects from an expired WIT with a valid in-window signature, and grade I or R ordering evidence.",
+    "Covered is CONFORMANT, NONCONFORMANT or ERROR; only NOT_COVERED withholds the full-set rates.",
+    "The set is public, so no blind test is claimed: an implementation must not special-case vector ids or message hashes against an answer key, and that rests on stated discipline and reviewable code."
+  ]
+}

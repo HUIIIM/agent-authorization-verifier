@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "N-21@T0+60",
+  "vector_id": "N-21",
+  "recipient_role": "client",
+  "protocol_version_sent": "1",
+  "request_sha256": "b619dad55b771429de6a0f3a87441c2a6a72d1fc8ace18bb932823446dfeff74",
+  "message_sha256": "76a49a6ce1f93e66890353b47a32c1bf10d09e3ade0f47c869a75e7530ffdccb",
+  "corresponding_request_sha256": "b45eca06ba15f0ca833675268e9f5e1c9e20cc0409a8d8fd8688c321f9dff628",
+  "command": [
+    "python3",
+    "adapters/wimse_conformance_adapter.py"
+  ],
+  "timeout_seconds": 10,
+  "exit_code": 0,
+  "timed_out": false,
+  "spawn_error": null,
+  "elapsed_ms": 84,
+  "stdout": {
+    "text": "{\"protocol_version\": \"1\", \"vector_id\": \"N-21\", \"evaluation_id\": \"N-21@T0+60\", \"outcome\": \"CLIENT_REJECT\", \"failure_stage\": \"COVERAGE\", \"failure_code\": \"E_COVERAGE_FORBIDDEN\", \"reconstructed_signature_base\": null, \"signature_base_unavailable_reason\": \"error\", \"notes\": \"CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=fail/E_COVERAGE_FORBIDDEN: component(s) that MUST NOT be signed are signed: @path;req; BASE=fail/E_BASE_COMPONENT: @path cannot be derived for a CONNECT request; DIGEST=pass; CRYPTO=blocked; AUD=skip; BINDING=pass; WINDOW=pass\"}\n",
+    "bytes": 569,
+    "truncated": false
+  },
+  "stderr": {
+    "text": "",
+    "bytes": 0,
+    "truncated": false
+  },
+  "outcome": "CLIENT_REJECT",
+  "error": null
+}
