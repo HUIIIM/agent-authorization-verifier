@@ -92,6 +92,21 @@ N-15 报 `E_SIGNATURE_INVALID`，而不是锚定的 `E_ALG_BINDING`：细分该�
 "@signature-params": ("@method" "@path" "@query" "workload-identity-token");created=1795000000;expires=1795000300;nonce="7f3a9c1e5b284d06a1f4e8c2b6d50937";tag="wimse-workload-to-workload";wimse-aud="https://svcb.example.com/gimme-ice-cream";wimse-sign-response
 ```
 
+**N-10 显名：结论不由受众比对独自承重**
+
+- 发布态：`REJECT`，`AUD` / `E_AUD_MISMATCH`，与锚定一致；此时签名有效（`CRYPTO=pass`）。
+- 只破坏签名、其余不变：仍为 `REJECT`，但首个失败阶段变为 `CRYPTO` / `E_SIGNATURE_INVALID`。
+- 因此签名在结论层非承重（有效与否都拒绝），在阶段层承重（只有签名有效时才归因到 `AUD`）。单看 N-10 的 `REJECT`，不能证明受众比对生效；要连同阶段 `AUD` 一起看。
+- N-10 只测 `wimse-aud` 尾斜杠这一种规范化变体，不测其他变体，也不测报文体积或结构边界（报文 971 字节）。
+
+**N-13 显名：派单所称的依据未证实，待派单方撤回或给出依据**
+
+- 发布态：`CLIENT_REJECT`，`BINDING` / `E_REQNONCE_MISMATCH`，与锚定一致。24/24 中计入的只有这一次评估。
+- 关于 N-13 的“fixture 碰撞”和“独立 4/4”两种说法，本仓和本次运行均无可复现证据，本交付件不主张其中任何一种。作者不代为撤回。
+- 能实测到的只有一点：把配对请求的 nonce 也改为全零，响应即被 `ACCEPT`。这符合规则（两值相等），也说明本例的拒绝由 nonce 不等承重。发布的配对请求 nonce 不是全零。
+
+以上两项由 `adapters/wimse_ablation.py` 复现，输出存于 `mv1038-smoke/ablation.json`；属诊断，不计分。
+
 ## 5. 探针面
 
 套件 0.6.1 不通过消息契约发送探针，探针是证据记录。`drive` 的原始报告因此把 6 项全列为 NOT_COVERED（`report.md`）。`adapters/wimse_probe_evidence.py` 另取证据并用套件的 `score` 命令重新计分（`report-with-probes.md`）；消息层结果不变。
@@ -135,6 +150,26 @@ python3 -m wimse_conformance.cli validate-report $RUN/report-with-probes.json
 
 以上命令退出码均为 0，两份报告均为 `admissible`。
 
+§4 的诊断：
+
+```bash
+python3 adapters/wimse_ablation.py $DATASET > $RUN/ablation.json
+```
+
+### CI 读数
+
+来源：GitHub Checks API，`GET /repos/HUIIIM/agent-authorization-verifier/commits/{sha}/check-runs`。
+head `e2a97caa5f1755b34d1646f512526053ae23827a`（跑分与证据首次提交）：
+
+| 检查 | 结论 |
+| --- | --- |
+| run-all + regen self-check（merge-gate，[run 51198459426](https://github.com/HUIIIM/agent-authorization-verifier/actions/runs/51198459426)） | success |
+| GitGuardian Security Checks | success |
+| Socket Security: Project Report | success |
+| Socket Security: Pull Request Alerts | success |
+
+CI 不运行本套件（套件为私有仓），只运行本仓测试与自检。文件无法记录含有它自身的提交的 CI，后续 head 的读数写在 PR 正文。
+
 ## 8. 证据文件（`docs/mv1038-smoke/`）
 
 - `results.json`、`report.json`、`report.md`：`drive` 原始输出。
@@ -142,3 +177,14 @@ python3 -m wimse_conformance.cli validate-report $RUN/report-with-probes.json
 - `probe-evidence.json`、`results-with-probes.json`、`report-with-probes.json`、`report-with-probes.md`：探针证据与重新计分。
 
 这些文件含数据集的公开测试报文内容（CC-BY-4.0，Jiahui Miao），不含私钥。
+- `ablation.json`：§4 中 N-10、N-13 的诊断输出。
+
+实际路径与派单、评估所列件名的对应：
+
+| 所列件名 | 本仓实际情况 |
+| --- | --- |
+| `scripts/conformance-adapter.js` | 不存在；实际为 `adapters/wimse_conformance_adapter.py` |
+| `implementations.json` | 已含：`adapters/implementations.json` |
+| `conformance/0.6.1/`、`results.jsonl` | 不存在；套件 0.6.1 输出的是 `docs/mv1038-smoke/results.json`，未另造副本 |
+| `run-manifest.json` | 不存在；套件 0.6.1 不产出此件。`report.json` 的 `suite_commit` 为 `null`，套件 commit 只有 §2 的文字记录 |
+| 向量（v6 数据集） | 未收入：已由 DOI 与 MD5 唯一定位（§2），不另存副本以免与 Zenodo 正本分叉。各报文的 SHA-256 在 `logs/` 中 |
