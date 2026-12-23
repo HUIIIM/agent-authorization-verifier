@@ -1,0 +1,28 @@
+{
+  "dataset_file_md5": "c2c2db1b526adeb8fd8f861f24488bcb",
+  "N-10": {
+    "message_bytes": 971,
+    "as_published": {
+      "outcome": "REJECT",
+      "failure_stage": "AUD",
+      "failure_code": "E_AUD_MISMATCH"
+    },
+    "signature_broken": {
+      "outcome": "REJECT",
+      "failure_stage": "CRYPTO",
+      "failure_code": "E_SIGNATURE_INVALID"
+    }
+  },
+  "N-13": {
+    "as_published": {
+      "outcome": "CLIENT_REJECT",
+      "failure_stage": "BINDING",
+      "failure_code": "E_REQNONCE_MISMATCH"
+    },
+    "paired_request_nonce_zeroed": {
+      "outcome": "ACCEPT",
+      "failure_stage": null,
+      "failure_code": null
+    }
+  }
+}

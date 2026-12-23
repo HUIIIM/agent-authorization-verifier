@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "P-02@T0+60",
+  "vector_id": "P-02",
+  "recipient_role": "client",
+  "protocol_version_sent": "1",
+  "request_sha256": "ccd341e331781b2a9f26d509306adec0b7878c5d409028a15853048da7c55f55",
+  "message_sha256": "360048eb80306eb7c5483a7f9861942cf3af5449448b0459e3a59983627a63fc",
+  "corresponding_request_sha256": "fe6fbddc22ca045c2e75322361bc48e4f2a53beee1c9317ee62e711de8602362",
+  "command": [
+    "python3",
+    "adapters/wimse_conformance_adapter.py"
+  ],
+  "timeout_seconds": 10,
+  "exit_code": 0,
+  "timed_out": false,
+  "spawn_error": null,
+  "elapsed_ms": 85,
+  "stdout": {
+    "text": "{\"protocol_version\": \"1\", \"vector_id\": \"P-02\", \"evaluation_id\": \"P-02@T0+60\", \"outcome\": \"ACCEPT\", \"failure_stage\": null, \"failure_code\": null, \"reconstructed_signature_base\": \"\\\"@status\\\": 404\\n\\\"workload-identity-token\\\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWIta2V5Iiwia3R5IjoiT0tQIiwieCI6IjRqVkF6Z0VQTzVuLTZqdWpTaXlRTUU1dC10SXpaQXBiaFI1Y1RQb2VkSUkifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1iLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0IifQ.iBAAT-2xF6Polfa49cDu4THgh3zhCdbAitBM5JIgxuuCEdbjMKglKVskt7E78jdE42i3FMMP9-Lw0PLRXwXaBQ\\n\\\"content-type\\\": text/plain\\n\\\"content-digest\\\": sha-256=:uJC3qmCc7n6/6w4N2I0vAfj1cd/hTOAhxLEYXmPbNno=:\\n\\\"@method\\\";req: GET\\n\\\"@path\\\";req: /gimme-ice-cream\\n\\\"@query\\\";req: ?flavor=vanilla\\n\\\"@signature-params\\\": (\\\"@status\\\" \\\"workload-identity-token\\\" \\\"content-type\\\" \\\"content-digest\\\" \\\"@method\\\";req \\\"@path\\\";req \\\"@query\\\";req);created=1795000002;expires=1795000302;nonce=\\\"2b8e4f0a9d1c3756e0a2b4c6d8f0a1b3\\\";tag=\\\"wimse-workload-to-workload\\\";wimse-req-nonce=\\\"7f3a9c1e5b284d06a1f4e8c2b6d50937\\\"\", \"signature_base_unavailable_reason\": null, \"notes\": \"CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=pass; CRYPTO=pass; AUD=skip; BINDING=pass; WINDOW=pass\"}\n",
+    "bytes": 1442,
+    "truncated": false
+  },
+  "stderr": {
+    "text": "",
+    "bytes": 0,
+    "truncated": false
+  },
+  "outcome": "ACCEPT",
+  "error": null
+}

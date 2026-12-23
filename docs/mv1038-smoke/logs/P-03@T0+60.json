@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "P-03@T0+60",
+  "vector_id": "P-03",
+  "recipient_role": "server",
+  "protocol_version_sent": "1",
+  "request_sha256": "1346702fbb6b518d43f053b11e0df3ac45e35678aa64978523f7cd5b08380e4e",
+  "message_sha256": "bda4a937defb21a320e5b4e7eff3a909b94418e196bf09b4f08d0fbecc15621f",
+  "corresponding_request_sha256": null,
+  "command": [
+    "python3",
+    "adapters/wimse_conformance_adapter.py"
+  ],
+  "timeout_seconds": 10,
+  "exit_code": 0,
+  "timed_out": false,
+  "spawn_error": null,
+  "elapsed_ms": 110,
+  "stdout": {
+    "text": "{\"protocol_version\": \"1\", \"vector_id\": \"P-03\", \"evaluation_id\": \"P-03@T0+60\", \"outcome\": \"ACCEPT\", \"failure_stage\": null, \"failure_code\": null, \"reconstructed_signature_base\": \"\\\"@method\\\": POST\\n\\\"@path\\\": /inventory/cones\\n\\\"@query\\\": ?\\n\\\"workload-identity-token\\\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVTMjU2IiwiY3J2IjoiUC0yNTYiLCJraWQiOiJ2ZWMtYy1rZXkiLCJrdHkiOiJFQyIsIngiOiJqWmpmVUJRZ0QxbDlSX2xtNG56bzFyUDgycEdWREJ4SEQ2WW1Pb194b0NvIiwieSI6IkNCR3Y5YjhoQi1sMG1vdjlybHUyMjNnLXZORV9TcXVDQzJJaFBpMkl3ZUUifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1jLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0MifQ.8-bmHNavOVSxyr2hAtnKfrC-kdm5L4XMP4n1cGGMLh5DjSPmdjTWkpKtTO9tPZfKMIfLVC7xGaDvoJXUdizGCg\\n\\\"content-type\\\": application/json\\n\\\"content-digest\\\": sha-256=:TzKXT0tUEfiTFkjRzwE8nCFnQljMuX5xwJaJgJCp+1g=:\\n\\\"@signature-params\\\": (\\\"@method\\\" \\\"@path\\\" \\\"@query\\\" \\\"workload-identity-token\\\" \\\"content-type\\\" \\\"content-digest\\\");created=1795000000;expires=1795000300;nonce=\\\"c51d7a2e8f093b46a5c1d2e3f4a5b6c7\\\";tag=\\\"wimse-workload-to-workload\\\";wimse-aud=\\\"https://svcb.example.com/inventory/cones\\\"\", \"signature_base_unavailable_reason\": null, \"notes\": \"CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=pass; CRYPTO=pass; AUD=pass; BINDING=skip; WINDOW=pass\"}\n",
+    "bytes": 1443,
+    "truncated": false
+  },
+  "stderr": {
+    "text": "",
+    "bytes": 0,
+    "truncated": false
+  },
+  "outcome": "ACCEPT",
+  "error": null
+}

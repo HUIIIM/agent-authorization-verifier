@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "P-04@T0+60",
+  "vector_id": "P-04",
+  "recipient_role": "server",
+  "protocol_version_sent": "1",
+  "request_sha256": "314296620a6edeb45b508fe26b58ea4db592d4f9e8453ec118b432268d71953c",
+  "message_sha256": "b45eca06ba15f0ca833675268e9f5e1c9e20cc0409a8d8fd8688c321f9dff628",
+  "corresponding_request_sha256": null,
+  "command": [
+    "python3",
+    "adapters/wimse_conformance_adapter.py"
+  ],
+  "timeout_seconds": 10,
+  "exit_code": 0,
+  "timed_out": false,
+  "spawn_error": null,
+  "elapsed_ms": 88,
+  "stdout": {
+    "text": "{\"protocol_version\": \"1\", \"vector_id\": \"P-04\", \"evaluation_id\": \"P-04@T0+60\", \"outcome\": \"ACCEPT\", \"failure_stage\": null, \"failure_code\": null, \"reconstructed_signature_base\": \"\\\"@method\\\": CONNECT\\n\\\"@authority\\\": svcb.example.com\\n\\\"workload-identity-token\\\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVkMjU1MTkiLCJjcnYiOiJFZDI1NTE5Iiwia2lkIjoidmVjLWEta2V5Iiwia3R5IjoiT0tQIiwieCI6Ik8zT2ZWbVBKM3BlWWhkRHJNd2VOSWlCT1FVNkpaQ05jWU1LMmtqVjBpM1kifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1hLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0EifQ.JCh9sN__1Al9xVB-K7CFafw1tDV8PCeZvyKdFyMmb9vvN4mK2ZGNbC6VLFpNzpVsgGBV0FwmzerDAFuikSJBCw\\n\\\"@signature-params\\\": (\\\"@method\\\" \\\"@authority\\\" \\\"workload-identity-token\\\");created=1795000000;expires=1795000300;nonce=\\\"9a0b1c2d3e4f5061728394a5b6c7d8e9\\\";tag=\\\"wimse-workload-to-workload\\\";wimse-aud=\\\"https://svcb.example.com\\\"\", \"signature_base_unavailable_reason\": null, \"notes\": \"CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=pass; BASE=pass; DIGEST=skip; CRYPTO=pass; AUD=pass; BINDING=skip; WINDOW=pass\"}\n",
+    "bytes": 1206,
+    "truncated": false
+  },
+  "stderr": {
+    "text": "",
+    "bytes": 0,
+    "truncated": false
+  },
+  "outcome": "ACCEPT",
+  "error": null
+}

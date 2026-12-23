@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "N-14@T0+60",
+  "vector_id": "N-14",
+  "recipient_role": "client",
+  "protocol_version_sent": "1",
+  "request_sha256": "34995c7428dfb6826221472dced8f2eb318db75c96e7d09fc01b5ce38fcee399",
+  "message_sha256": "550a0a7ab963d949c5f6ced99d59275d25c9df170a98ce217134dc76914143e8",
+  "corresponding_request_sha256": "fe6fbddc22ca045c2e75322361bc48e4f2a53beee1c9317ee62e711de8602362",
+  "command": [
+    "python3",
+    "adapters/wimse_conformance_adapter.py"
+  ],
+  "timeout_seconds": 10,
+  "exit_code": 0,
+  "timed_out": false,
+  "spawn_error": null,
+  "elapsed_ms": 85,
+  "stdout": {
+    "text": "{\"protocol_version\": \"1\", \"vector_id\": \"N-14\", \"evaluation_id\": \"N-14@T0+60\", \"outcome\": \"CLIENT_REJECT\", \"failure_stage\": \"BINDING\", \"failure_code\": \"E_RESPONSE_UNSIGNED\", \"reconstructed_signature_base\": null, \"signature_base_unavailable_reason\": \"unsigned\", \"notes\": \"CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=skip; PARAMS=skip; COVERAGE=skip; BASE=skip; DIGEST=skip; CRYPTO=skip; AUD=skip; BINDING=fail/E_RESPONSE_UNSIGNED: request carried wimse-sign-response=true but the response is unsigned; WINDOW=skip\"}\n",
+    "bytes": 513,
+    "truncated": false
+  },
+  "stderr": {
+    "text": "",
+    "bytes": 0,
+    "truncated": false
+  },
+  "outcome": "CLIENT_REJECT",
+  "error": null
+}

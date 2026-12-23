@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "N-03@T0+60",
+  "vector_id": "N-03",
+  "recipient_role": "server",
+  "protocol_version_sent": "1",
+  "request_sha256": "dd632ff212108a427021a830ba89605dd63cb0b7e5f3b62ec4f39e7ed55c1694",
+  "message_sha256": "4b0dd2f4683d346e9b9a7f5ab75a9346f198a09c662768eb4bc83d940be88dee",
+  "corresponding_request_sha256": null,
+  "command": [
+    "python3",
+    "adapters/wimse_conformance_adapter.py"
+  ],
+  "timeout_seconds": 10,
+  "exit_code": 0,
+  "timed_out": false,
+  "spawn_error": null,
+  "elapsed_ms": 108,
+  "stdout": {
+    "text": "{\"protocol_version\": \"1\", \"vector_id\": \"N-03\", \"evaluation_id\": \"N-03@T0+60\", \"outcome\": \"REJECT\", \"failure_stage\": \"COVERAGE\", \"failure_code\": \"E_DIGEST_MISSING\", \"reconstructed_signature_base\": \"\\\"@method\\\": POST\\n\\\"@path\\\": /inventory/cones\\n\\\"@query\\\": ?\\n\\\"workload-identity-token\\\": eyJhbGciOiJFZDI1NTE5Iiwia2lkIjoiaXNzdWVyLWtleSIsInR5cCI6IndpdCtqd3QifQ.eyJjbmYiOnsiandrIjp7ImFsZyI6IkVTMjU2IiwiY3J2IjoiUC0yNTYiLCJraWQiOiJ2ZWMtYy1rZXkiLCJrdHkiOiJFQyIsIngiOiJqWmpmVUJRZ0QxbDlSX2xtNG56bzFyUDgycEdWREJ4SEQ2WW1Pb194b0NvIiwieSI6IkNCR3Y5YjhoQi1sMG1vdjlybHUyMjNnLXZORV9TcXVDQzJJaFBpMkl3ZUUifX0sImV4cCI6MTc5NTAwMzYwMCwiaWF0IjoxNzk0OTk5OTQwLCJpc3MiOiJodHRwczovL2V4YW1wbGUuY29tL2lzc3VlciIsImp0aSI6IndpdC1jLTE3OTUwMDAwMDAiLCJzdWIiOiJ3aW1zZTovL2V4YW1wbGUuY29tL3N2Y0MifQ.8-bmHNavOVSxyr2hAtnKfrC-kdm5L4XMP4n1cGGMLh5DjSPmdjTWkpKtTO9tPZfKMIfLVC7xGaDvoJXUdizGCg\\n\\\"content-type\\\": application/json\\n\\\"@signature-params\\\": (\\\"@method\\\" \\\"@path\\\" \\\"@query\\\" \\\"workload-identity-token\\\" \\\"content-type\\\");created=1795000000;expires=1795000300;nonce=\\\"c51d7a2e8f093b46a5c1d2e3f4a5b6c7\\\";tag=\\\"wimse-workload-to-workload\\\";wimse-aud=\\\"https://svcb.example.com/inventory/cones\\\"\", \"signature_base_unavailable_reason\": null, \"notes\": \"CONTEXT=pass; PARSE=pass; WIT=pass; SELECT=pass; PARAMS=pass; COVERAGE=fail/E_DIGEST_MISSING: message has a body but no Content-Digest header (section 3); BASE=pass; DIGEST=skip; CRYPTO=fail/E_SIGNATURE_INVALID: signature does not verify under the cnf-bound key; AUD=pass; BINDING=skip; WINDOW=pass\"}\n",
+    "bytes": 1517,
+    "truncated": false
+  },
+  "stderr": {
+    "text": "",
+    "bytes": 0,
+    "truncated": false
+  },
+  "outcome": "REJECT",
+  "error": null
+}
